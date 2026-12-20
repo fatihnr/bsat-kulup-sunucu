@@ -1,0 +1,2 @@
+drwxrwxr-x 2 anarf kulup 4096 Dec 20 12:44 /srv/kulup
+kulup:x:1001:anarf
