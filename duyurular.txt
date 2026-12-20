@@ -1,0 +1,4 @@
+5 Aralık: Python ile Otomasyon Atölyesi, C Blok 102
+12 Aralık: Siber Güvenlik ve Ağ Temelleri Semineri
+19 Aralık: Dönem Sonu Proje Sunumları ve Tanışma
+26 Aralık: Linux Sunucu Yönetimi Soru-Cevap Günü

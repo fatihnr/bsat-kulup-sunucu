@@ -1,0 +1,2 @@
+*/5 * * * * /home/anarf/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 anarf anarf 549 Dec 20 12:48 duyuru.sh
